@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
-  <title id="title">Shiyuan AI</title>
+  <title id="title">噬元AI · SHIYUAN AI</title>
   <desc id="desc">AI Agents × Cybersecurity</desc>
   <defs>
     <clipPath id="panel"><rect width="1200" height="300" rx="16"/></clipPath>
@@ -12,8 +12,8 @@
     <path d="M622 0H1200V300H449Z" fill="url(#dots)"/>
     <g fill="#14232d" font-family="Arial, Helvetica, sans-serif">
       <path fill="#ed4025" d="M58 65 71 43H87L74 65ZM81 65 94 43H103L90 65Z"/>
-      <text x="117" y="62" font-size="20" font-weight="700" letter-spacing="3.3">SECURITY RESEARCH</text>
-      <text x="54" y="178" font-weight="800" font-size="98" letter-spacing="-3.6">Shiyuan AI</text>
+      <text x="120" y="62" font-size="21" font-weight="700" letter-spacing="4">SHIYUAN AI</text>
+      <text x="52" y="179" font-family="'PingFang SC', 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" font-weight="900" font-size="96" letter-spacing="-2">噬元<tspan dx="8" font-family="Arial, Helvetica, sans-serif">AI</tspan></text>
       <text x="59" y="252" font-size="27" font-weight="500" letter-spacing="0.6">AI Agents <tspan fill="#ed4025">×</tspan> Cybersecurity</text>
     </g>
     <!-- Cropped jaw motif and four descending data blocks. -->
