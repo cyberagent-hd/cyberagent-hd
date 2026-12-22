@@ -8,12 +8,12 @@
   <tr>
     <th width="33%" align="left">01　自动化攻防</th>
     <th width="34%" align="left">02　AI 安全</th>
-    <th width="33%" align="left">03　Agent 研究</th>
+    <th width="33%" align="left">03　智能体研究</th>
   </tr>
   <tr>
     <td valign="top">探索 AI 在攻防演练中的应用，评估自动化对分析效率和判断准确性的影响。</td>
-    <td valign="top">研究大模型与智能体自身的安全，重点关注敏感数据保护和权限边界。</td>
-    <td valign="top">研究智能体如何规划任务、使用工具和相互协作，以及如何从失败中恢复。</td>
+    <td valign="top">研究大模型和智能体的安全性，关注敏感数据保护与访问控制。</td>
+    <td valign="top">研究智能体的任务规划、工具调用与多智能体协作，关注复杂任务中的可靠性。</td>
   </tr>
 </table>
 
